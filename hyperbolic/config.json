@@ -1,0 +1,30 @@
+{
+    "number_of_grid_points_x": 501,
+    "number_of_grid_points_y": 401,
+    "number_of_grid_points_z": 301,
+
+    "check_orth": 1,
+    "check_jac": 1,
+    "check_step_xi": 0,
+    "check_step_et": 0,
+    "check_step_zt": 0,
+    "check_smooth_xi": 1,
+    "check_smooth_et": 1,
+    "check_smooth_zt": 1,
+
+    "geometry_input_file": "hyperbolic/prep_grid_bdry/data_file_3d.txt",
+    "grid_export_dir": "hyperbolic/generate_grid/output",
+
+    "flag_stretch": 0,
+
+    "hyperbolic": {
+        "coef": 65.0,
+        "bdry_x_type": 1,
+        "epsilon_x": 0.0,
+        "bdry_y_type": 1,
+        "epsilon_y": 0.0,
+        "direction": "z",
+        "t2b": 1,
+        "step_input_file": "hyperbolic/prep_grid_bdry/step_file_3d.txt"
+    }
+}
